@@ -1,4 +1,4 @@
-> Source: [skills/engineering/wizard/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d/skills/engineering/wizard/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/wizard/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/wizard/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Wizard
