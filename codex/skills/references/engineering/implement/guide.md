@@ -1,4 +1,4 @@
-> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/8755a4c96542ff9da36645553da16948ca9f77f1/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Implement the work described by the user in the spec or tickets.
