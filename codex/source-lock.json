@@ -1,11 +1,11 @@
 {
   "upstream": {
     "repository": "mattpocock/skills",
-    "commit": "8755a4c96542ff9da36645553da16948ca9f77f1"
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
   },
   "source": {
     "repository": "medking82/mattpocock_skills",
-    "commit": "8755a4c96542ff9da36645553da16948ca9f77f1"
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
   },
   "groups": {
     "engineering": [
@@ -43,6 +43,7 @@
       "chief-of-staff",
       "claude-handoff",
       "loop-me",
+      "perfect-docs",
       "setup-ts-deep-modules",
       "software-factory",
       "writing-beats",

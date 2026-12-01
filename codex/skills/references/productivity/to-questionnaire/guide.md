@@ -1,4 +1,4 @@
-> Source: [skills/productivity/to-questionnaire/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/8755a4c96542ff9da36645553da16948ca9f77f1/skills/productivity/to-questionnaire/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/to-questionnaire/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/to-questionnaire/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them.
