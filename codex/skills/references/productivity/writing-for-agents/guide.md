@@ -1,4 +1,4 @@
-> Source: [skills/productivity/writing-for-agents/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/writing-for-agents/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/productivity/writing-for-agents/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.

@@ -1,4 +1,4 @@
-> Source: [skills/engineering/wayfinder/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wayfinder/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/wayfinder/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/wayfinder/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the repo's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
@@ -38,7 +38,7 @@ The whole map at low resolution, loaded once per session. Open tickets are **not
 
 <!-- the index: one line per closed ticket, enough to judge relevance, then zoom the link for the detail the ticket holds -->
 
-- [<closed ticket title>](https://github.com/medking82/mattpocock_skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wayfinder/link): <one-line gist of the answer>
+- [<closed ticket title>](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/wayfinder/link): <one-line gist of the answer>
 
 ## Not yet specified
 

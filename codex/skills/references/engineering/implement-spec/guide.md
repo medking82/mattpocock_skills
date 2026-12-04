@@ -1,4 +1,4 @@
-> Source: [skills/engineering/implement-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/implement-spec/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/implement-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/implement-spec/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.
@@ -34,6 +34,6 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 7. Once all tickets are complete, call the Skill tool with `code-review` on the integration branch. Fix all issues raised by the code review in a single fresh **implementer subagent**.
 
-8. If a draft PR exists, mark it ready for review. Otherwise, resolve each ticket the way the issue tracker closes work, and report the integration branch.
+8. If a draft PR exists, comment the code review's reports on it and mark it ready for review. Otherwise, resolve each ticket the way the issue tracker closes work, and report the integration branch.
 
 9. Clean up all **implementer subagent** worktrees.
