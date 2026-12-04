@@ -1,4 +1,4 @@
-> Source: [skills/engineering/prototype/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/engineering/prototype/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/prototype/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/skills/engineering/prototype/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Prototype
@@ -9,8 +9,8 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:
 
-- **"Does this logic / state model feel right?"** → [LOGIC.md](LOGIC.md). Build a single shareable HTML file (free-play buttons plus tabbed guided walkthroughs) that pushes the state machine through cases that are hard to reason about on paper, and that a non-developer can drive.
-- **"What should this look like?"** → [UI.md](UI.md). Generate several radically different UI variations on a single route, switchable via a URL search param and a floating bottom bar.
+- **"Does this logic / state model feel right?"** → read [LOGIC.md](LOGIC.md).
+- **"What should this look like?"** → read [UI.md](UI.md).
 
 The two branches produce very different artifacts, so getting this wrong wastes the whole prototype. If the question is genuinely ambiguous and the user isn't reachable, default to whichever branch better matches the surrounding code (a backend module → logic; a page or component → UI) and state the assumption at the top of the prototype.
 

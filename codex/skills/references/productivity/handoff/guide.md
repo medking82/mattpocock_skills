@@ -1,4 +1,4 @@
-> Source: [skills/productivity/handoff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/58af1d77d729302e277e034758973e42561a63f8/skills/productivity/handoff/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/handoff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/skills/productivity/handoff/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
