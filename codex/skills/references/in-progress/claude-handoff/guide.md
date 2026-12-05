@@ -1,4 +1,4 @@
-> Source: [skills/in-progress/claude-handoff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/in-progress/claude-handoff/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/in-progress/claude-handoff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/in-progress/claude-handoff/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Write a handoff summary of the current conversation so a fresh agent can continue the work. Save it to the temporary directory of the user's OS, then launch a background agent seeded with it as its prompt: `claude --bg --name "<descriptive name>" -- "$(cat <summary file>)"`. Passing the file keeps the shell from running backticks or expanding `$` in the summary. It starts in the current working directory and returns immediately; the user manages it with `claude agents`.

@@ -1,4 +1,4 @@
-> Source: [skills/engineering/implement-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/engineering/implement-spec/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/implement-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/implement-spec/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.
@@ -9,7 +9,7 @@ The goal is the entire spec implemented on a single **integration branch**, with
 
 The tickets are not a list of steps. They are a **task graph** with blocking relationships between them. This means there is always a **frontier** of tickets which are ready to be grabbed.
 
-Start every subagent with a fresh context window.
+Delegate all hands-on work, including debugging, to subagents, each started with a fresh context window.
 
 Communication to and from subagents should be sparse. Communicate primarily through **context pointers**: to the spec, tickets, research notes, and previous commits. Don't duplicate information already available via pointers.
 

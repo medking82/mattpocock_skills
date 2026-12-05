@@ -1,4 +1,4 @@
-> Source: [skills/engineering/diagnosing-bugs/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/engineering/diagnosing-bugs/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/diagnosing-bugs/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/diagnosing-bugs/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Diagnosing Bugs
