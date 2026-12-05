@@ -1,4 +1,4 @@
-> Source: [skills/misc/scaffold-exercises/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/skills/misc/scaffold-exercises/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/misc/scaffold-exercises/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/misc/scaffold-exercises/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Scaffold Exercises
