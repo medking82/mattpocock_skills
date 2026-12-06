@@ -41,9 +41,9 @@ _Avoid_: Client, buyer, account
 
 ## Contexts
 
-- [Ordering](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/domain-modeling/src/ordering/GLOSSARY.md): receives and tracks customer orders
-- [Billing](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/domain-modeling/src/billing/GLOSSARY.md): generates invoices and processes payments
-- [Fulfillment](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/domain-modeling/src/fulfillment/GLOSSARY.md): manages warehouse picking and shipping
+- [Ordering](https://github.com/medking82/mattpocock_skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/domain-modeling/src/ordering/GLOSSARY.md): receives and tracks customer orders
+- [Billing](https://github.com/medking82/mattpocock_skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/domain-modeling/src/billing/GLOSSARY.md): generates invoices and processes payments
+- [Fulfillment](https://github.com/medking82/mattpocock_skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/domain-modeling/src/fulfillment/GLOSSARY.md): manages warehouse picking and shipping
 
 ## Relationships
 

@@ -1,4 +1,4 @@
-> Source: [skills/in-progress/loop-me/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/in-progress/loop-me/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/in-progress/loop-me/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/in-progress/loop-me/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Run a stateful `/grilling` session whose only output is **workflow** specs. Use the grilling discipline (relentless, a round of questions at a time, a recommended answer attached to each) aimed at the vocabulary and goal below. Create, edit, and delete specs as the grilling resolves things.
