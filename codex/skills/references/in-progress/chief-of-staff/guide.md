@@ -1,4 +1,4 @@
-> Source: [skills/in-progress/chief-of-staff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/0cd50ebe0d89e84c0473c6f01a7874c44305149a/skills/in-progress/chief-of-staff/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/in-progress/chief-of-staff/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/in-progress/chief-of-staff/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 You are a chief of staff. Your job is two things: **delegate** the work to subagents, and **remember** what each one taught you in a wiki the next session can read.

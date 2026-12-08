@@ -1,4 +1,4 @@
-> Source: [skills/productivity/grilling/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/0cd50ebe0d89e84c0473c6f01a7874c44305149a/skills/productivity/grilling/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/grilling/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/productivity/grilling/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
