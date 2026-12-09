@@ -1,4 +1,4 @@
-> Source: [skills/engineering/to-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/to-spec/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/to-spec/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/engineering/to-spec/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.

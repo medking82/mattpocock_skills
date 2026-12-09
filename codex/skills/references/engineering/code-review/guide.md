@@ -1,4 +1,4 @@
-> Source: [skills/engineering/code-review/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/engineering/code-review/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/code-review/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/engineering/code-review/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Two-axis review of the changes since a fixed point the user supplies:
