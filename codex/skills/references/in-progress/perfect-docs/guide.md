@@ -1,4 +1,4 @@
-> Source: [skills/in-progress/perfect-docs/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/1fffdf0c54d934d4cde43044cdf7477ec5284dfd/skills/in-progress/perfect-docs/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/in-progress/perfect-docs/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/in-progress/perfect-docs/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Perfect Docs
