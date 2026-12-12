@@ -1,4 +1,4 @@
-> Source: [skills/in-progress/software-factory/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/in-progress/software-factory/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/in-progress/software-factory/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/5bcbabacf49c8158152a05ce361e0b5b846dd888/skills/in-progress/software-factory/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 A **software factory** is a system of agents that turns tickets, PRs and schedules into merged code, deployed on remote infrastructure the user chooses. This skill is the language for designing one. Use these terms, and only these, when discussing or whiteboarding a factory; when the user reaches for a word under _Avoid_, name the canonical term.

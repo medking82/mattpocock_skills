@@ -1,4 +1,4 @@
-> Source: [skills/productivity/teach/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/productivity/teach/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/teach/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/5bcbabacf49c8158152a05ce361e0b5b846dd888/skills/productivity/teach/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
