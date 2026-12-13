@@ -1,4 +1,4 @@
-> Source: [skills/engineering/improve-codebase-architecture/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering/improve-codebase-architecture/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/improve-codebase-architecture/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/engineering/improve-codebase-architecture/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Improve Codebase Architecture
