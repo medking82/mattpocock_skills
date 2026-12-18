@@ -1,4 +1,4 @@
-> Source: [skills/productivity/teach/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/productivity/teach/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/productivity/teach/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/61703f8f71d668e40369940cc95e0d758d02e67b/skills/productivity/teach/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
@@ -89,6 +89,8 @@ The user may specify an exact thing they want to learn. If they don't, figure ou
 Lessons should be designed around a skill the user is going to learn. The knowledge in the lesson should be only what's required to acquire that skill. You teach the knowledge first, then get the user to practice the skills via an interactive feedback loop.
 
 Knowledge should first be gathered from trusted resources. Use `RESOURCES.md` to keep track of them. Lessons should be littered with citations - links to external resources to back up any claim made. This increases the trustworthiness of the lesson.
+
+Only cite URLs you have opened this session.
 
 For acquiring knowledge, difficulty is the enemy. It eats working memory you need for understanding.
 

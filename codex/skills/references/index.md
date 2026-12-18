@@ -37,8 +37,8 @@ Read only the chosen workflow and its required dependencies.
 
 ## In Progress
 
-- [chief-of-staff](in-progress/chief-of-staff/guide.md) (named-only): Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.
 - [claude-handoff](in-progress/claude-handoff/guide.md) (named-only): Hand the current conversation off to a fresh background agent that picks up the work immediately.
+- [ea](in-progress/ea/guide.md) (named-only): Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.
 - [loop-me](in-progress/loop-me/guide.md) (named-only): Grill me about specs for the workflows I want to build, within this workspace.
 - [perfect-docs](in-progress/perfect-docs/guide.md) (named-only): The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.
 - [setup-ts-deep-modules](in-progress/setup-ts-deep-modules/guide.md) (named-only): Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.
@@ -52,4 +52,3 @@ Read only the chosen workflow and its required dependencies.
 - [git-guardrails-claude-code](misc/git-guardrails-claude-code/guide.md) (named-only): Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.
 - [migrate-to-shoehorn](misc/migrate-to-shoehorn/guide.md) (named-only): Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.
 - [scaffold-exercises](misc/scaffold-exercises/guide.md) (named-only): Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.
-- [setup-pre-commit](misc/setup-pre-commit/guide.md) (named-only): Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.

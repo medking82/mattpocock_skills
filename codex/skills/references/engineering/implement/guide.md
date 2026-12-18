@@ -1,4 +1,4 @@
-> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/61703f8f71d668e40369940cc95e0d758d02e67b/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Implement the work described by the user in the spec or tickets.
@@ -11,4 +11,4 @@ Run typechecking regularly, single test files regularly, and the full test suite
 
 Once done, commit your work to the current branch.
 
-Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.
+Then call the Skill tool with "code-review" to review all commits made in this session. Commit any fixes on top.

@@ -1,4 +1,4 @@
-> Source: [skills/engineering/to-tickets/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/engineering/to-tickets/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/to-tickets/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/61703f8f71d668e40369940cc95e0d758d02e67b/skills/engineering/to-tickets/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # To Tickets

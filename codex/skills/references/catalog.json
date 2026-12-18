@@ -406,21 +406,6 @@
       }
     },
     {
-      "id": "chief-of-staff",
-      "bucket": "in-progress",
-      "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
-      "promoted": false,
-      "implicit": false,
-      "host": "portable",
-      "guide": "references/in-progress/chief-of-staff/guide.md",
-      "source_path": "skills/in-progress/chief-of-staff/SKILL.md",
-      "source_metadata": {
-        "name": "chief-of-staff",
-        "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
-        "disable-model-invocation": true
-      }
-    },
-    {
       "id": "claude-handoff",
       "bucket": "in-progress",
       "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
@@ -433,6 +418,21 @@
         "name": "claude-handoff",
         "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
         "argument-hint": "What will the next session be used for?",
+        "disable-model-invocation": true
+      }
+    },
+    {
+      "id": "ea",
+      "bucket": "in-progress",
+      "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+      "promoted": false,
+      "implicit": false,
+      "host": "portable",
+      "guide": "references/in-progress/ea/guide.md",
+      "source_path": "skills/in-progress/ea/SKILL.md",
+      "source_metadata": {
+        "name": "ea",
+        "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
         "disable-model-invocation": true
       }
     },
@@ -581,20 +581,6 @@
       "source_metadata": {
         "name": "scaffold-exercises",
         "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section."
-      }
-    },
-    {
-      "id": "setup-pre-commit",
-      "bucket": "misc",
-      "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
-      "promoted": false,
-      "implicit": true,
-      "host": "portable",
-      "guide": "references/misc/setup-pre-commit/guide.md",
-      "source_path": "skills/misc/setup-pre-commit/SKILL.md",
-      "source_metadata": {
-        "name": "setup-pre-commit",
-        "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing."
       }
     }
   ]

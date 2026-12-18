@@ -1,11 +1,11 @@
 {
   "upstream": {
     "repository": "mattpocock/skills",
-    "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b"
   },
   "source": {
     "repository": "medking82/mattpocock_skills",
-    "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b"
   },
   "groups": {
     "engineering": [
@@ -40,8 +40,8 @@
       "writing-for-agents"
     ],
     "in-progress": [
-      "chief-of-staff",
       "claude-handoff",
+      "ea",
       "loop-me",
       "perfect-docs",
       "setup-ts-deep-modules",
@@ -53,8 +53,7 @@
     "misc": [
       "git-guardrails-claude-code",
       "migrate-to-shoehorn",
-      "scaffold-exercises",
-      "setup-pre-commit"
+      "scaffold-exercises"
     ]
   }
 }
