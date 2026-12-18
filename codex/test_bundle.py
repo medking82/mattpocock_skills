@@ -70,7 +70,7 @@ class BundleTests(unittest.TestCase):
         self.assertTrue(items["code-review"]["promoted"] and items["code-review"]["implicit"])
         self.assertTrue(items["implement"]["promoted"])
         self.assertFalse(items["implement"]["implicit"])
-        self.assertFalse(items["chief-of-staff"]["promoted"])
+        self.assertFalse(items["ea"]["promoted"])
         self.assertEqual(items["claude-handoff"]["host"], "claude")
 
     def test_packaged_source_integrity(self):
