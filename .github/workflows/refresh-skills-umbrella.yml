@@ -6,8 +6,8 @@ name: Refresh skills umbrella
 # the default branch because scheduled workflows run from there.
 on:
   schedule:
-    # Thirty minutes after fork-sync-upstream.yml ('57 */6 * * *').
-    - cron: '27 */6 * * *'
+    # Thirty minutes after fork-sync-upstream.yml ('23 */6 * * *').
+    - cron: '53 */6 * * *'
   push:
     branches: [main]
     paths: ['skills/**']
