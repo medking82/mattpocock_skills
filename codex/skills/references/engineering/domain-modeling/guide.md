@@ -1,4 +1,4 @@
-> Source: [skills/engineering/domain-modeling/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/domain-modeling/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/domain-modeling/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/domain-modeling/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Domain Modeling
@@ -46,6 +46,10 @@ When the user uses a term that conflicts with the existing language in `GLOSSARY
 ### Sharpen fuzzy language
 
 When the user uses vague or overloaded terms, propose a precise canonical term. "You're saying 'account': do you mean the Customer or the User? Those are different things."
+
+### Qualify generic nouns
+
+When a generic noun (action, event, status, type) would mean two things in one context, **qualify** it with the concept that owns it: **Message Action**, not **Action**. Across contexts, leave it bare: the context already **qualifies** it.
 
 ### Discuss concrete scenarios
 

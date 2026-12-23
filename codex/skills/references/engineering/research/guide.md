@@ -1,4 +1,4 @@
-> Source: [skills/engineering/research/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/research/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/research/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/research/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Spin up a **background agent** to do the research, so you keep working while it reads. Start it with a fresh context window.
