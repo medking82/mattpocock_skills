@@ -1,4 +1,4 @@
-> Source: [skills/engineering/retro/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/retro/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/retro/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/retro/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs.

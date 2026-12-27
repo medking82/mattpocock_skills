@@ -1,11 +1,11 @@
-> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/implement/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/implement/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 Implement the work described by the user in the spec or tickets.
 
 If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
-Call the Skill tool with "tdd" where possible, at pre-agreed seams.
+Before you change behaviour, call the Skill tool with "tdd".
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
