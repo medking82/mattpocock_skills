@@ -1,4 +1,4 @@
-> Source: [skills/engineering/setup-matt-pocock-skills/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/engineering/setup-matt-pocock-skills/SKILL.md). Adapted for the single skills entrypoint.
+> Source: [skills/engineering/setup-matt-pocock-skills/SKILL.md](https://github.com/medking82/mattpocock_skills/blob/03e803c058c5ce2c73de44cf0ebadb3945e136a4/skills/engineering/setup-matt-pocock-skills/SKILL.md). Adapted for the single skills entrypoint.
 > Apply [Codex compatibility](../../compatibility.md) before these source instructions.
 
 # Setup Matt Pocock's Skills
@@ -85,22 +85,14 @@ The block:
 ```markdown
 ## Agent skills
 
-### Issue tracker
-
-[one-line summary of where issues are tracked]. See `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-[one-line summary of the label vocabulary]. See `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-[one-line summary of layout: "single-context" or "multi-context"]. See `docs/agents/domain.md`.
+- Before you create, read or change an issue or PR, read `docs/agents/issue-tracker.md`.
+- Before you apply a triage label, read `docs/agents/triage-labels.md`.
+- Before you name a domain concept, read `docs/agents/domain.md`.
 ```
 
-On GitLab, end the `### Issue tracker` summary with: "Write merge request (MR) descriptions with the `pr` skill."
+On GitLab, add a bullet: "Write merge request (MR) descriptions with the `pr` skill."
 
-Include the `### Triage labels` sub-block, and write `docs/agents/triage-labels.md`, only when `triage` is installed and Section B ran. When it isn't, both are omitted.
+Include the triage-labels bullet, and write `docs/agents/triage-labels.md`, only when `triage` is installed and Section B ran. When it isn't, both are omitted.
 
 When Section B ran on GitHub or GitLab, create each configured label the tracker lacks (`gh label create` / `glab label create`).
 
